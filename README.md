@@ -1,4 +1,4 @@
-![Sean Donovan Banner](your-banner.png)
+![Sean Donovan Banner](SeanDonovanLinkedInTag.png)
 
 <!--
 **sdonovan43/sdonovan43** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
