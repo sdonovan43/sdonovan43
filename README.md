@@ -17,7 +17,6 @@
 | **[VolcanoLikely](https://github.com/sdonovan43/VolcanoLikely)** | Live volcano monitor joining the Smithsonian GVP Holocene roster with NASA FIRMS thermal detections into an interactive Folium map, degrading gracefully at every stage. |
 | **[lru-ttl-cache](https://github.com/sdonovan43/lru-ttl-cache)** | Thread-safe single-file LRU cache with per-entry TTL for .NET 10 — O(1) ops, injectable clock, 25 self-tests at startup, zero dependencies. |
 
-
 ## 🚧 On the Workbench
 
 | | | |
@@ -25,11 +24,17 @@
 | 🔜 **Picard** | Phase 3 | LoRA smoke test + bare-prompt persona probes on the UD-Q4_K_XL GGUF |
 | 🔜 **CacheWatch** | Tauri dashboard | React/TypeScript real-time charts over the Rust telemetry API |
 | 📬 **Have a problem worth solving?** | | Medallion pipelines, Fabric migrations, LLM tooling — [email me](mailto:donovan.tech@outlook.com) or open an idea in [Discussions](https://github.com/sdonovan43/Fabric-Cpp-Nodejs-Tools/discussions). |
-## Toolchain
 
-**Data:** Microsoft Fabric · Databricks · PySpark · DuckDB · SQL Server / T-SQL · dbt · Parquet / Delta · Kimball dimensional modeling
-**AI:** Unsloth · Qwen LoRA fine-tuning · Ollama · GPT-4o · RAG patterns
-**Engineering:** Python · Rust · C# / .NET · Node.js · Git (SHA-256 object format, conventional commits)
+## 🧰 Toolchain
+
+**Data & BI**
+Microsoft Fabric (Lakehouse · OneLake · Notebooks) · Databricks · PySpark · SQL Server / T-SQL · DuckDB · dbt · Parquet / Delta · Power BI (DAX, semantic modeling) · SSAS (tabular & multidimensional) · SSRS · Kimball dimensional modeling
+
+**AI & LLM**
+Unsloth (LoRA fine-tuning) · Qwen · GGUF · Ollama · Azure OpenAI · RAG architectures · local-LLM observability
+
+**Engineering**
+Python · Rust · C# / .NET · Node.js / Electron · REST APIs · Git & conventional commits
 
 ---
 
