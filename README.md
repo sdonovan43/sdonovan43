@@ -2,7 +2,7 @@
 
 - 🔭 Building: medallion ETL reference benches (local DuckDB ↔ Fabric PySpark) and LLM persona fine-tuning with Unsloth
 - 🧠 Also: Rust telemetry for local LLM runtimes, live-API data pipelines, .NET systems programming
-- 📫 Reach me: Donovan.tech@outlook.com · [LinkedIn](https://www.linkedin.com/in/sean-donovan-4545a011/)
+- 📫 Reach me: [donovan.tech@outlook.com](mailto:donovan.tech@outlook.com) · [LinkedIn](https://www.linkedin.com/in/sean-donovan-4545a011/)
 
 ---
 
@@ -24,7 +24,7 @@
 |---|---|---|
 | 🔜 **Picard** | Phase 3 | LoRA smoke test + bare-prompt persona probes on the UD-Q4_K_XL GGUF |
 | 🔜 **CacheWatch** | Tauri dashboard | React/TypeScript real-time charts over the Rust telemetry API |
-| 📬 **Have a problem worth solving?** | | Medallion pipelines, Fabric migrations, LLM tooling — [email me](mailto:Donovan.tech@outlook.com) or open an idea in [Discussions](https://github.com/sdonovan43/Fabric-Cpp-Nodejs-Tools/discussions). |
+| 📬 **Have a problem worth solving?** | | Medallion pipelines, Fabric migrations, LLM tooling — [email me](mailto:donovan.tech@outlook.com) or open an idea in [Discussions](https://github.com/sdonovan43/Fabric-Cpp-Nodejs-Tools/discussions). |
 ## Toolchain
 
 **Data:** Microsoft Fabric · Databricks · PySpark · DuckDB · SQL Server / T-SQL · dbt · Parquet / Delta · Kimball dimensional modeling
