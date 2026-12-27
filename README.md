@@ -10,9 +10,9 @@
 
 | | |
 |---|---|
+| **[Picard](https://github.com/sdonovan43/Picard)** | Persona fine-tuning with Unsloth LoRA: a captain-like assistant voice trained into Qwen weights from a canonical persona, golden anchors, and provenance-tracked synthetic data. |
 | **[Fabric-Cpp-Nodejs-Tools](https://github.com/sdonovan43/Fabric-Cpp-Nodejs-Tools)** | Medallion (bronze→silver→gold) ETL bench on DuckDB plus matching Microsoft Fabric PySpark notebooks — deterministic and reproducible, no cloud login required. |
 | **[AdvWorksDW-Pyspark](https://github.com/sdonovan43/AdvWorksDW-Pyspark)** | Distributed PySpark ETL over the AdventureWorksDW2022 warehouse on Databricks Community Edition, with SQL Server JDBC and DBFS storage. |
-| **[Picard](https://github.com/sdonovan43/Picard)** | Persona fine-tuning with Unsloth LoRA: a captain-like assistant voice trained into Qwen weights from a canonical persona, golden anchors, and provenance-tracked synthetic data. |
 | **[CacheWatch](https://github.com/sdonovan43/CacheWatch)** | Rust + Tokio telemetry collector for local LLM runtimes (Ollama, LM Studio, llama.cpp) with GPU/system metrics and SQLite storage. |
 | **[VolcanoLikely](https://github.com/sdonovan43/VolcanoLikely)** | Live volcano monitor joining the Smithsonian GVP Holocene roster with NASA FIRMS thermal detections into an interactive Folium map, degrading gracefully at every stage. |
 | **[lru-ttl-cache](https://github.com/sdonovan43/lru-ttl-cache)** | Thread-safe single-file LRU cache with per-entry TTL for .NET 10 — O(1) ops, injectable clock, 25 self-tests at startup, zero dependencies. |
